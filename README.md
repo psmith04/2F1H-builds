@@ -26,5 +26,8 @@ Use the host's local IP on the same home network. Over the internet, use a VPN s
 | Attack | Left click: stomp | Left click: sword, or hold to draw the bow |
 | Weapons | | 1 sword, 2 bow |
 | Other | Right click: zoom | E dismount / remount, V switch view, right click zoom |
+| Revive | Hold F next to the downed rider (5 s) | Hold F next to the downed mount (5 s) |
 
 Esc frees the mouse, and clicking the game window grabs it again.
+
+At 0 HP you're **downed**: you can't move or attack until your partner revives you. While the rider is seated, hits land on the mount. If you're both down, the run starts over.
