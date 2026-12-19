@@ -8,7 +8,7 @@ Playtest builds of **2F1H** (working title), a co-op game for two: one player is
 
 Windows will probably say **"Windows protected your PC"** the first time, because the game isn't code-signed. Click **More info**, then **Run anyway**.
 
-**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.2.1 (743efc4)`. The host turns away anyone whose label differs.
+**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.3.0 (68e2c95)`. The host turns away anyone whose label differs.
 
 ## Playing together
 
@@ -21,14 +21,20 @@ Use the host's local IP on the same home network. Over the internet, use a VPN s
 
 | | Mount | Rider |
 |---|---|---|
-| Move | W/S drive, A/D steer | WASD (on foot) |
+| Move | W/S drive, A/D steer, hold Shift: sprint (uses stamina; ramming enemies needs sprint speed) | WASD (on foot) |
 | Look | Mouse | Mouse (aims too) |
 | Attack | Left click: stomp | Left click: sword, or hold to draw the bow |
 | Weapons | | 1 sword, 2 bow |
-| Jump / block | Space: jump | Right click with the sword out: raise the shield (blocks hits from the front, and protects the mount while seated) |
+| Jump / block | Space: jump | Right click with the sword out: raise the shield (blocks hits from the front, and protects the mount while seated; uses stamina) |
 | Other | Right click: zoom | E dismount / remount, V switch view, right click with the bow out: zoom |
 | Revive | Hold F next to the downed rider (5 s) | Hold F next to the downed mount (5 s) |
 
 Esc frees the mouse, and clicking the game window grabs it again.
 
-At 0 HP you're **downed**: you can't move or attack until your partner revives you. While the rider is seated, hits land on the mount. If you're both down, the run starts over.
+At 0 HP you're **downed**: you can't move or attack until your partner revives you. While the rider is seated, hits land on the mount. If you're both down, the run is lost.
+
+**Stamina** (the thin bar at the bottom) drains while the mount sprints or the rider holds the shield up, and refills on its own. If it runs dry it turns red, and you can't use it again until it has refilled a bit.
+
+## A run
+
+The run starts when both players are in. Survive **5 waves** of enemies; clearing a wave revives and fully heals you both. Clear wave 5 to win. When the run ends, the host can restart or go back to the menu.
