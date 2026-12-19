@@ -8,7 +8,7 @@ Playtest builds of **2F1H** (working title), a co-op game for two: one player is
 
 Windows will probably say **"Windows protected your PC"** the first time, because the game isn't code-signed. Click **More info**, then **Run anyway**.
 
-**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.1.2 (558204f)`. The host turns away anyone whose label differs.
+**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.2.1 (743efc4)`. The host turns away anyone whose label differs.
 
 ## Playing together
 
@@ -25,7 +25,8 @@ Use the host's local IP on the same home network. Over the internet, use a VPN s
 | Look | Mouse | Mouse (aims too) |
 | Attack | Left click: stomp | Left click: sword, or hold to draw the bow |
 | Weapons | | 1 sword, 2 bow |
-| Other | Right click: zoom | E dismount / remount, V switch view, right click zoom |
+| Jump / block | Space: jump | Right click with the sword out: raise the shield (blocks hits from the front, and protects the mount while seated) |
+| Other | Right click: zoom | E dismount / remount, V switch view, right click with the bow out: zoom |
 | Revive | Hold F next to the downed rider (5 s) | Hold F next to the downed mount (5 s) |
 
 Esc frees the mouse, and clicking the game window grabs it again.
