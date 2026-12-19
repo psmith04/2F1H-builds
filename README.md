@@ -8,7 +8,7 @@ Playtest builds of **2F1H** (working title), a co-op game for two: one player is
 
 Windows will probably say **"Windows protected your PC"** the first time, because the game isn't code-signed. Click **More info**, then **Run anyway**.
 
-**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.3.0 (68e2c95)`. The host turns away anyone whose label differs.
+**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.3.2 (ceb6720)`. The host turns away anyone whose label differs.
 
 ## Playing together
 
@@ -29,7 +29,7 @@ Use the host's local IP on the same home network. Over the internet, use a VPN s
 | Other | Right click: zoom | E dismount / remount, V switch view, right click with the bow out: zoom |
 | Revive | Hold F next to the downed rider (5 s) | Hold F next to the downed mount (5 s) |
 
-Esc frees the mouse, and clicking the game window grabs it again.
+Esc opens the pause menu: your stats and upgrades, Resume, Restart (host only), Main menu, Quit.
 
 At 0 HP you're **downed**: you can't move or attack until your partner revives you. While the rider is seated, hits land on the mount. If you're both down, the run is lost.
 
@@ -37,4 +37,4 @@ At 0 HP you're **downed**: you can't move or attack until your partner revives y
 
 ## A run
 
-The run starts when both players are in. Survive **5 waves** of enemies; clearing a wave revives and fully heals you both. Clear wave 5 to win. When the run ends, the host can restart or go back to the menu.
+The run starts when both players are in. Survive **5 waves** of enemies; clearing a wave revives and fully heals you both, then each of you picks **1 of 3 upgrades** for your own role (more HP, armor, damage...). The next wave starts once you've both picked. Clear wave 5 to win. When the run ends, the host can restart or go back to the menu.
