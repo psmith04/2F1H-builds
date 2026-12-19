@@ -8,7 +8,7 @@ Playtest builds of **2F1H** (working title), a co-op game for two: one player is
 
 Windows will probably say **"Windows protected your PC"** the first time, because the game isn't code-signed. Click **More info**, then **Run anyway**.
 
-**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.3.2 (ceb6720)`. The host turns away anyone whose label differs.
+**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.3.3 (ca05fd3)`. The host turns away anyone whose label differs.
 
 ## Playing together
 
@@ -26,6 +26,7 @@ Use the host's local IP on the same home network. Over the internet, use a VPN s
 | Attack | Left click: stomp | Left click: sword, or hold to draw the bow |
 | Weapons | | 1 sword, 2 bow |
 | Jump / block | Space: jump | Right click with the sword out: raise the shield (blocks hits from the front, and protects the mount while seated; uses stamina) |
+| Skill | Q (picked after wave 1) | Q (picked after wave 1) |
 | Other | Right click: zoom | E dismount / remount, V switch view, right click with the bow out: zoom |
 | Revive | Hold F next to the downed rider (5 s) | Hold F next to the downed mount (5 s) |
 
@@ -37,4 +38,7 @@ At 0 HP you're **downed**: you can't move or attack until your partner revives y
 
 ## A run
 
-The run starts when both players are in. Survive **5 waves** of enemies; clearing a wave revives and fully heals you both, then each of you picks **1 of 3 upgrades** for your own role (more HP, armor, damage...). The next wave starts once you've both picked. Clear wave 5 to win. When the run ends, the host can restart or go back to the menu.
+The run starts when both players are in. Survive **5 waves** of enemies; clearing a wave revives and fully heals you both, then each of you picks an upgrade for your own role. The next wave starts once you've both picked.
+
+- **After wave 1:** pick your **skill**, used with Q (its cooldown shows top left). Mount: *Intimidate* (roar: nearby enemies flee, brutes lose their attack) or *Brace* (no knockback, the rider can't be knocked off). Rider: *Javelin* (heavy throw that pins an enemy in place) or *Motivate* (the mount gets unlimited stamina for a few seconds).
+- **After waves 2 to 4:** pick **1 of 3**: stat boosts that stack (HP, armor, damage, shorter skill cooldown...) or one-time modifiers (mount: *Shockwave*, *Trample*; rider: *Triple Shot*, *Bleed*). Clear wave 5 to win. When the run ends, the host can restart or go back to the menu.
