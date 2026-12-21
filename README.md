@@ -8,7 +8,7 @@ Playtest builds of **2F1H** (working title), a co-op game for two: one player is
 
 Windows will probably say **"Windows protected your PC"** the first time, because the game isn't code-signed. Click **More info**, then **Run anyway**.
 
-**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.3.3 (ca05fd3)`. The host turns away anyone whose label differs.
+**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.4.1 (3aecd43)`. The host turns away anyone whose label differs.
 
 ## Playing together
 
@@ -39,6 +39,8 @@ At 0 HP you're **downed**: you can't move or attack until your partner revives y
 ## A run
 
 The run starts when both players are in. Survive **5 waves** of enemies; clearing a wave revives and fully heals you both, then each of you picks an upgrade for your own role. The next wave starts once you've both picked.
+
+The arena is 100 × 100 m with rocks, pillars, low walls and raised plateaus with ramps. The mount can jump the low walls and the 1 m ledge; enemies have to walk around. Enemies come in from the edges: **chasers** (fast, weak), **brutes** (slow, hit hard, can knock the rider off) and **archers** (keep their distance and shoot the rider; a red line shows where they're aiming, and you can block the arrow with the shield or hide behind cover). Hits are real: a swing or arrow has to actually reach a body, so aim up or down with the mouse.
 
 - **After wave 1:** pick your **skill**, used with Q (its cooldown shows top left). Mount: *Intimidate* (roar: nearby enemies flee, brutes lose their attack) or *Brace* (no knockback, the rider can't be knocked off). Rider: *Javelin* (heavy throw that pins an enemy in place) or *Motivate* (the mount gets unlimited stamina for a few seconds).
 - **After waves 2 to 4:** pick **1 of 3**: stat boosts that stack (HP, armor, damage, shorter skill cooldown...) or one-time modifiers (mount: *Shockwave*, *Trample*; rider: *Triple Shot*, *Bleed*). Clear wave 5 to win. When the run ends, the host can restart or go back to the menu.
