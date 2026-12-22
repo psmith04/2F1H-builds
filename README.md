@@ -8,12 +8,14 @@ Playtest builds of **2F1H** (working title), a co-op game for two: one player is
 
 Windows will probably say **"Windows protected your PC"** the first time, because the game isn't code-signed. Click **More info**, then **Run anyway**.
 
-**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.5.1 (2430146)`. The host turns away anyone whose label differs.
+**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.6.0 (2b2ff3c)`. The host turns away anyone whose label differs.
 
 ## Playing together
 
 1. **Host:** pick a role (Mount or Rider) and click **Host**. If Windows asks about the firewall, click **Allow**.
 2. **Joiner:** type the host's IP address, pick the other role, and click **Join**.
+
+**Playing alone:** tick **AI partner** before you click Host, and a bot plays the other role.
 
 Use the host's local IP on the same home network. Over the internet, use a VPN such as [Tailscale](https://tailscale.com) and the host's Tailscale IP (`100.x.y.z`). The game uses UDP port 7777.
 
@@ -21,7 +23,7 @@ Use the host's local IP on the same home network. Over the internet, use a VPN s
 
 | | Mount | Rider |
 |---|---|---|
-| Move | W/S drive, A/D steer, hold Shift: sprint (uses stamina; ramming enemies needs sprint speed) | WASD (on foot) |
+| Move | W drive, A/D steer, S brake / back up (braking hard at speed skids), hold Shift: sprint (uses stamina; ramming enemies needs sprint speed; turning is wide at a sprint) | WASD (on foot) |
 | Look | Mouse | Mouse (aims too) |
 | Attack | Left click: stomp | Left click: sword, or hold to draw the bow |
 | Weapons | | 1 sword, 2 bow |
@@ -46,7 +48,9 @@ The mount is a horse with real legs, and it can fall:
 - **Edges:** walking or running off a high edge (the plateaus) makes it stumble and fall, throwing the rider. Sprinting off clears the edge like a jump. The 1 m ledge is safe.
 - **Logs:** the brown logs trip the mount if it sprints into them without jumping, throwing the rider. Slower, a log just blocks it. Jump them.
 - **Knocked off:** the rider (now a knight with real arms and legs) flips through the air, lands on their back, and has to get up before they can walk, fight or remount.
-- After a fall it lies there a moment, then gets up. Falls cost no HP. Enemies come in from the edges: **chasers** (fast, weak), **brutes** (slow, hit hard, can knock the rider off) and **archers** (keep their distance and shoot the rider; a red line shows where they're aiming, and you can block the arrow with the shield or hide behind cover). Hits are real: a swing or arrow has to actually reach a body, so aim up or down with the mouse. Every hit has weight: the action freezes for a split second and the camera jolts.
+- After a fall it lies there a moment, then gets up. Falls cost no HP. Enemies come in from the edges: **chasers** (fast, weak), **brutes** (slow, hit hard, can knock the rider off) and **archers** (keep their distance and shoot the rider; a red line shows where they're aiming, and you can block the arrow with the shield or hide behind cover). Hits are real: a swing or arrow has to actually reach a body, so aim up or down with the mouse. Every hit has weight: the action freezes for a split second, the camera jolts and shakes, and what was hit flashes white.
+
+**Weight:** everything has a mass. Light enemies (archers, chasers) get knocked around; brutes barely budge, and the mount hardly moves when hit. A hard enough hit **staggers** an enemy (it reels back and stops attacking for a moment); a light one just makes it flinch. The rider's sword swing commits: the hit lands at the slash, and you can't raise the shield until the swing is over (a click pressed a little early is remembered). The mount has momentum: letting go of W coasts to a stop, S brakes. Falls are fast, and big drops make the mount stagger on landing.
 
 - **After wave 1:** pick your **skill**, used with Q (its cooldown shows top left). Mount: *Intimidate* (roar: nearby enemies flee, brutes lose their attack) or *Brace* (no knockback, the rider can't be knocked off). Rider: *Javelin* (heavy throw that pins an enemy in place) or *Motivate* (the mount gets unlimited stamina for a few seconds).
 - **After waves 2 to 4:** pick **1 of 3**: stat boosts that stack (HP, armor, damage, shorter skill cooldown...) or one-time modifiers (mount: *Shockwave*, *Trample*; rider: *Triple Shot*, *Bleed*). Clear wave 5 to win. When the run ends, the host can restart or go back to the menu.
