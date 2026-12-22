@@ -8,7 +8,7 @@ Playtest builds of **2F1H** (working title), a co-op game for two: one player is
 
 Windows will probably say **"Windows protected your PC"** the first time, because the game isn't code-signed. Click **More info**, then **Run anyway**.
 
-**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.4.1 (3aecd43)`. The host turns away anyone whose label differs.
+**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.5.0 (a55a608)`. The host turns away anyone whose label differs.
 
 ## Playing together
 
@@ -25,7 +25,7 @@ Use the host's local IP on the same home network. Over the internet, use a VPN s
 | Look | Mouse | Mouse (aims too) |
 | Attack | Left click: stomp | Left click: sword, or hold to draw the bow |
 | Weapons | | 1 sword, 2 bow |
-| Jump / block | Space: jump | Right click with the sword out: raise the shield (blocks hits from the front, and protects the mount while seated; uses stamina) |
+| Jump / block | Space: jump (while moving forward; costs stamina) | Right click with the sword out: raise the shield (blocks hits from the front, and protects the mount while seated; uses stamina) |
 | Skill | Q (picked after wave 1) | Q (picked after wave 1) |
 | Other | Right click: zoom | E dismount / remount, V switch view, right click with the bow out: zoom |
 | Revive | Hold F next to the downed rider (5 s) | Hold F next to the downed mount (5 s) |
@@ -40,7 +40,12 @@ At 0 HP you're **downed**: you can't move or attack until your partner revives y
 
 The run starts when both players are in. Survive **5 waves** of enemies; clearing a wave revives and fully heals you both, then each of you picks an upgrade for your own role. The next wave starts once you've both picked.
 
-The arena is 100 × 100 m with rocks, pillars, low walls and raised plateaus with ramps. The mount can jump the low walls and the 1 m ledge; enemies have to walk around. Enemies come in from the edges: **chasers** (fast, weak), **brutes** (slow, hit hard, can knock the rider off) and **archers** (keep their distance and shoot the rider; a red line shows where they're aiming, and you can block the arrow with the shield or hide behind cover). Hits are real: a swing or arrow has to actually reach a body, so aim up or down with the mouse.
+The arena is 100 × 100 m with rocks, pillars, low walls and raised plateaus with ramps. The mount can jump the low walls and the 1 m ledge; enemies have to walk around.
+
+The mount is a horse with real legs, and it can fall:
+- **Edges:** walking or running off a high edge (the plateaus) makes it stumble and fall, throwing the rider. Sprinting off clears the edge like a jump. The 1 m ledge is safe.
+- **Logs:** the brown logs trip the mount if it sprints into them without jumping, throwing the rider. Slower, a log just blocks it. Jump them.
+- After a fall it lies there a moment, then gets up. Falls cost no HP. Enemies come in from the edges: **chasers** (fast, weak), **brutes** (slow, hit hard, can knock the rider off) and **archers** (keep their distance and shoot the rider; a red line shows where they're aiming, and you can block the arrow with the shield or hide behind cover). Hits are real: a swing or arrow has to actually reach a body, so aim up or down with the mouse.
 
 - **After wave 1:** pick your **skill**, used with Q (its cooldown shows top left). Mount: *Intimidate* (roar: nearby enemies flee, brutes lose their attack) or *Brace* (no knockback, the rider can't be knocked off). Rider: *Javelin* (heavy throw that pins an enemy in place) or *Motivate* (the mount gets unlimited stamina for a few seconds).
 - **After waves 2 to 4:** pick **1 of 3**: stat boosts that stack (HP, armor, damage, shorter skill cooldown...) or one-time modifiers (mount: *Shockwave*, *Trample*; rider: *Triple Shot*, *Bleed*). Clear wave 5 to win. When the run ends, the host can restart or go back to the menu.
