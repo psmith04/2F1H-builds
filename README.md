@@ -8,7 +8,7 @@ Playtest builds of **2F1H** (working title), a co-op game for two: one player is
 
 Windows will probably say **"Windows protected your PC"** the first time, because the game isn't code-signed. Click **More info**, then **Run anyway**.
 
-**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.6.2 (7038154)`. The host turns away anyone whose label differs.
+**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.6.3 (3e54f10)`. The host turns away anyone whose label differs.
 
 ## Playing together
 
@@ -47,6 +47,8 @@ The host picks the map in the menu (the joiner gets the host's). The run starts 
 **The Castle** (default) is a raid in **4 sections**: storm the field, fight along the outer wall, take the courtyard, then storm the keep. Each section has a goal shown at the top of the screen (for now: kill every enemy). Clearing it opens the **gate** ahead. Ride to the **campfire** behind it: it revives and fully heals you both, then each of you picks an upgrade for your own role, and the next section starts once you've both picked. Archers stand on the wall-walks; the ramps up are off the courtyard's south and east walls. If you're both down, the **whole run** starts over.
 
 Other maps: **Arena** (100 × 100 m, rocks, pillars, low walls, plateaus with ramps; three sections), **The Drowned Valley**, and **The Gauntlet** (a tight, foggy test raid). The mount can jump low walls and 1 m ledges; enemies have to walk around.
+
+**Combat Playground** is a practice field: launch lanes with single and triple walls (launch from the white stripes), blue sparring pads and two ramps. The host presses **Esc** for its controls: restart a lane, spawn enemies, turn their AI on or off, refill HP and stamina. Hits, shield blocks and missed swings now have their own sounds.
 
 The mount is a horse with real legs, and it can fall:
 - **Edges:** walking or running off a high edge (the plateaus) makes it stumble and fall, throwing the rider. Sprinting off clears the edge like a jump. The 1 m ledge is safe.
