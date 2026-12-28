@@ -8,7 +8,7 @@ Playtest builds of **2F1H** (working title), a co-op game for two: one player is
 
 Windows will probably say **"Windows protected your PC"** the first time, because the game isn't code-signed. Click **More info**, then **Run anyway**.
 
-**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.6.1 (39e7c47)`. The host turns away anyone whose label differs.
+**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.6.2 (7038154)`. The host turns away anyone whose label differs.
 
 ## Playing together
 
@@ -25,12 +25,14 @@ Use the host's local IP on the same home network. Over the internet, use a VPN s
 |---|---|---|
 | Move | W drive, A/D steer, S brake / back up (braking hard at speed skids), hold Shift: sprint (uses stamina; ramming enemies needs sprint speed; turning is wide at a sprint) | WASD (on foot) |
 | Look | Mouse | Mouse (aims too) |
-| Attack | Left click: stomp | Left click: sword, or hold to draw the bow |
+| Attack | Left click: stomp. Hold R, let go: **Launch Rider** (see below) | Left click: sword, or hold to draw the bow |
 | Weapons | | 1 sword, 2 bow |
 | Jump / block | Space: jump (while moving forward; costs stamina) | Right click with the sword out: raise the shield (blocks hits from the front, and protects the mount while seated; uses stamina) |
 | Skill | Q (picked at the first campfire) | Q (picked at the first campfire) |
 | Other | Right click: zoom | E dismount / remount, V switch view, right click with the bow out: zoom |
 | Revive | Hold F next to the downed rider (5 s) | Hold F next to the downed mount (5 s) |
+
+**Launch Rider** (mount, hold R): the horse gathers itself on its haunches while you hold, then bucks the seated rider forward when you let go. The rider flies through any enemies in the way (each takes a heavy hit and gets knocked back), lands on foot a few meters ahead, lies down a moment, and has to walk back and remount (E). Throws are longer and harder the longer you hold (up to 1 s) and the faster you're going: a charged sprint throws furthest. 10 s cooldown. Rider, watch for the gather.
 
 Esc opens the pause menu: your stats and upgrades, Resume, Restart (host only), Main menu, Quit.
 
