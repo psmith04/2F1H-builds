@@ -8,7 +8,7 @@ Playtest builds of **2F1H** (working title), a co-op game for two: one player is
 
 Windows will probably say **"Windows protected your PC"** the first time, because the game isn't code-signed. Click **More info**, then **Run anyway**.
 
-**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.6.3 (3e54f10)`. The host turns away anyone whose label differs.
+**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.6.4 (2bbfd36)`. The host turns away anyone whose label differs.
 
 ## Playing together
 
@@ -28,8 +28,8 @@ Use the host's local IP on the same home network. Over the internet, use a VPN s
 | Attack | Left click: stomp. Hold R, let go: **Launch Rider** (see below) | Left click: sword, or hold to draw the bow |
 | Weapons | | 1 sword, 2 bow |
 | Jump / block | Space: jump (while moving forward; costs stamina) | Right click with the sword out: raise the shield (blocks hits from the front, and protects the mount while seated; uses stamina) |
-| Skill | Q (picked at the first campfire) | Q (picked at the first campfire) |
-| Other | Right click: zoom | E dismount / remount, V switch view, right click with the bow out: zoom |
+| Skills | Up to 3: tap Q = skill 1, hold Q + left click = skill 2, hold Q + right click = skill 3 (hold Q and let go = cancel) | Same as the mount |
+| Other | Right click: zoom | E dismount / remount, right click with the bow out: zoom |
 | Revive | Hold F next to the downed rider (5 s) | Hold F next to the downed mount (5 s) |
 
 **Launch Rider** (mount, hold R): the horse gathers itself on its haunches while you hold, then bucks the seated rider forward when you let go. The rider flies through any enemies in the way (each takes a heavy hit and gets knocked back), lands on foot a few meters ahead, lies down a moment, and has to walk back and remount (E). Throws are longer and harder the longer you hold (up to 1 s) and the faster you're going: a charged sprint throws furthest. 10 s cooldown. Rider, watch for the gather.
@@ -48,6 +48,10 @@ The host picks the map in the menu (the joiner gets the host's). The run starts 
 
 Other maps: **Arena** (100 × 100 m, rocks, pillars, low walls, plateaus with ramps; three sections), **The Drowned Valley**, and **The Gauntlet** (a tight, foggy test raid). The mount can jump low walls and 1 m ledges; enemies have to walk around.
 
+**Survivors** (prototype): no objectives, just survive eight one-minute waves in one big arena. Every kill gives shared XP; each level up pauses the game while you both pick an upgrade (levels 2, 5 and 9 are skill picks). Optional bonus events (a timed race, holding a summit, carrying a chalice) give extra XP. Last until the eighth minute ends to win.
+
+**Chainbridge** (prototype): a longer raid in six stages: clear the market, the moat guards (drop the bridge and cross), a ring course on a ridge, hold Signal Hill, clear the courtyard, then the rider fetches the Grail on foot and you escape.
+
 **Combat Playground** is a practice field: launch lanes with single and triple walls (launch from the white stripes), blue sparring pads and two ramps. The host presses **Esc** for its controls: restart a lane, spawn enemies, turn their AI on or off, refill HP and stamina. Hits, shield blocks and missed swings now have their own sounds.
 
 The mount is a horse with real legs, and it can fall:
@@ -58,5 +62,5 @@ The mount is a horse with real legs, and it can fall:
 
 **Weight:** everything has a mass. Light enemies (archers, chasers) get knocked around; brutes barely budge, and the mount hardly moves when hit. A hard enough hit **staggers** an enemy (it reels back and stops attacking for a moment); a light one just makes it flinch. The rider's sword swing commits: the hit lands at the slash, and you can't raise the shield until the swing is over (a click pressed a little early is remembered). The mount has momentum: letting go of W coasts to a stop, S brakes. Falls are fast, and big drops make the mount stagger on landing.
 
-- **At the first campfire:** pick your **skill**, used with Q (its cooldown shows top left). Mount: *Intimidate* (roar: nearby enemies flee, brutes lose their attack) or *Brace* (no knockback, the rider can't be knocked off). Rider: *Javelin* (heavy throw that pins an enemy in place) or *Motivate* (the mount gets unlimited stamina for a few seconds).
-- **At later campfires:** pick **1 of 3**: stat boosts that stack (HP, armor, damage, shorter skill cooldown...) or one-time modifiers (mount: *Shockwave*, *Trample*; rider: *Triple Shot*, *Bleed*). Clear the last section to win. When the run ends, the host can restart or go back to the menu.
+- **At campfires 1, 3 and 5:** pick a **skill** (up to 3, see Controls; cooldowns show top left). Mount: *Intimidate* (roar: nearby enemies flee), *Brace* (no knockback, rider can't be knocked off), *Rear Kick* (sends enemies behind you flying very far), *Flame Trail* (burning hoofprints for 4 s), *Poop* (3 mines behind you that make enemies fall over). Rider: *Javelin* (pins an enemy), *Motivate* (unlimited mount stamina for a few seconds), *Bomb* (lobbed blast; too close and it throws you off the horse), *Lasso* (drag the enemy you aim at to you), *Caltrops* (spikes ahead that hurt enemies on them).
+- **At the other campfires:** pick **1 of 3**: stat boosts that stack (HP, armor, damage, stamina, knockback, launch distance, shorter skill cooldown, and rare ones: higher jump, an extra arrow per shot...) or one-time modifiers (mount: *Shockwave*, *Trample*; rider: *Triple Shot*, *Bleed*). Clear the last section to win. When the run ends, the host can restart or go back to the menu.
