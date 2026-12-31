@@ -8,7 +8,7 @@ Playtest builds of **2F1H** (working title), a co-op game for two: one player is
 
 Windows will probably say **"Windows protected your PC"** the first time, because the game isn't code-signed. Click **More info**, then **Run anyway**.
 
-**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.6.6 (a4f9469)`. The host turns away anyone whose label differs.
+**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.6.7 (bd7d0fd)`. The host turns away anyone whose label differs.
 
 ## Playing together
 
@@ -48,7 +48,9 @@ The host picks the map in the menu (the joiner gets the host's). The run starts 
 
 Other maps: **Arena** (100 × 100 m, rocks, pillars, low walls, plateaus with ramps; three sections), **The Drowned Valley**, and **The Gauntlet** (a tight, foggy test raid). The mount can jump low walls and 1 m ledges; enemies have to walk around.
 
-**Survivors** (prototype): no objectives, just survive eight one-minute waves in one big arena. Every kill gives shared XP; each level up pauses the game while you both pick an upgrade (levels 2, 5 and 9 are skill picks). Optional bonus events (a timed race, holding a summit, carrying a chalice) give extra XP. Last until the eighth minute ends to win.
+**Survivors** (prototype): no objectives, just survive as long as you can in one big arena. Waves last 90 seconds and never stop; each one brings tougher, harder-hitting enemies. Every kill gives shared XP; each level up pauses the game while you both pick an upgrade (levels 2, 5 and 9 are skill picks). Optional bonus events (a timed race, holding a summit, carrying a chalice) give extra XP. The run ends when you're both down; the results show the wave you reached.
+
+From wave 3, watch for **Lancers**: one aims a red lane on the ground at you, the lane freezes, then it charges straight down it. If the lance hits you while mounted, the rider is thrown off and the horse is knocked down for a moment, whatever your stability or Brace. Get out of the lane once it freezes, or jump the lance. A stomp or full bow shot while it aims cancels the charge; after a miss it stands still for a few seconds, open to attack.
 
 **Chainbridge** (prototype): a longer raid in six stages: clear the market, the moat guards (drop the bridge and cross), a ring course on a ridge, hold Signal Hill, clear the courtyard, then the rider fetches the Grail on foot and you escape.
 
@@ -62,5 +64,5 @@ The mount is a horse with real legs, and it can fall:
 
 **Weight:** everything has a mass. Light enemies (archers, chasers) get knocked around; brutes barely budge, and the mount hardly moves when hit. A hard enough hit **staggers** an enemy (it reels back and stops attacking for a moment); a light one just makes it flinch. The rider's sword swing commits: the hit lands at the slash, and you can't raise the shield until the swing is over (a click pressed a little early is remembered). The mount has momentum: letting go of W coasts to a stop, S brakes. Falls are fast, and big drops make the mount stagger on landing.
 
-- **At campfires 1, 3 and 5:** pick a **skill** (up to 3, see Controls; the card shows which key it goes on, cooldowns show top left). Mount: *Intimidate* (roar: nearby enemies flee), *Brace* (no knockback, rider can't be knocked off; hits still hurt), *Rear Kick* (sends enemies behind you flying very far), *Flame Trail* (burning hoofprints for 4 s), *Poop* (3 mines behind you that make enemies fall over). Rider: *Javelin* (pins an enemy), *Motivate* (refills the mount's stamina, then it's free for 5 s), *Bomb* (lobbed blast; too close and it throws you off the horse), *Lasso* (drag the enemy you aim at to you), *Caltrops* (spikes ahead that hurt enemies on them).
+- **At campfires 1, 3 and 5:** pick a **skill** (up to 3, see Controls; the card shows which key it goes on, cooldowns show top left). Mount: *Intimidate* (roar: nearby enemies flee), *Brace* (no knockback, rider can't be knocked off; hits still hurt, and it doesn't stop a Lancer), *Rear Kick* (sends enemies behind you flying very far), *Flame Trail* (burning hoofprints for 4 s), *Poop* (3 mines behind you that make enemies fall over). Rider: *Javelin* (pins an enemy), *Motivate* (refills the mount's stamina, then it's free for 5 s), *Bomb* (lobbed blast; too close and it throws you off the horse), *Lasso* (drag the enemy you aim at to you), *Caltrops* (spikes ahead that hurt enemies on them).
 - **At the other campfires:** pick **1 of 3**: stat boosts that stack (HP, armor, damage, stamina, knockback, launch distance, shorter skill cooldown; mount speed, turning, stamina refill and ram damage; sword speed and reach, bow draw speed; for both: critical hit chance and damage, health regeneration, revive speed; and rare ones: higher jump, an extra arrow per shot, arrows that pierce an enemy...) or one-time modifiers (mount: *Shockwave*, *Trample*; rider: *Triple Shot*, *Bleed*). Clear the last section to win. When the run ends, the host can restart or go back to the menu.
