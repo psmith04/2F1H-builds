@@ -8,7 +8,7 @@ Playtest builds of **2F1H** (working title), a co-op game for two: one player is
 
 Windows will probably say **"Windows protected your PC"** the first time, because the game isn't code-signed. Click **More info**, then **Run anyway**.
 
-**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.6.7 (bd7d0fd)`. The host turns away anyone whose label differs.
+**Both players must run the exact same build.** The version label is in the bottom-right corner, e.g. `v0.6.8 (f83acad)`. The host turns away anyone whose label differs.
 
 ## Playing together
 
@@ -51,6 +51,8 @@ Other maps: **Arena** (100 × 100 m, rocks, pillars, low walls, plateaus with ra
 **Survivors** (prototype): no objectives, just survive as long as you can in one big arena. Waves last 90 seconds and never stop; each one brings tougher, harder-hitting enemies. Every kill gives shared XP; each level up pauses the game while you both pick an upgrade (levels 2, 5 and 9 are skill picks). Optional bonus events (a timed race, holding a summit, carrying a chalice) give extra XP. The run ends when you're both down; the results show the wave you reached.
 
 From wave 3, watch for **Lancers**: one aims a red lane on the ground at you, the lane freezes, then it charges straight down it. If the lance hits you while mounted, the rider is thrown off and the horse is knocked down for a moment, whatever your stability or Brace. Get out of the lane once it freezes, or jump the lance. A stomp or full bow shot while it aims cancels the charge; after a miss it stands still for a few seconds, open to attack.
+
+Enemies sometimes drop a **heart** (a glowing red ball; brutes and Lancers always drop one). Touch it to heal 15% of your max HP; it vanishes after 30 s. A player at full HP leaves it for their partner, and a heart the mount picks up with the rider seated heals whichever of you is lower. Damage you take shows under the crosshair, and both HP bars show current / max. The host can open **Upgrades** from the Esc menu (or F4) to add or remove upgrades for testing.
 
 **Chainbridge** (prototype): a longer raid in six stages: clear the market, the moat guards (drop the bridge and cross), a ring course on a ridge, hold Signal Hill, clear the courtyard, then the rider fetches the Grail on foot and you escape.
 
